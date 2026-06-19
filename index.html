@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hỗ trợ VKS TOTP</title>
+<meta name="description" content="Trang hỗ trợ chính thức cho ứng dụng VKS TOTP.">
+<style>
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:#f6f7f9;color:#1f2328;line-height:1.65}
+header{background:linear-gradient(135deg,#0077b6,#023e8a);color:#fff;padding:56px 20px;text-align:center}
+header h1{margin:0 0 12px;font-size:34px} header p{max-width:720px;margin:auto;font-size:17px}
+main{max-width:980px;margin:-28px auto 40px;padding:0 18px}
+.card{background:#fff;border:1px solid #e4e7ec;border-radius:16px;padding:26px;margin-bottom:18px;box-shadow:0 8px 24px rgba(16,24,40,.06)}
+h2{margin-top:0;color:#006494}.notice{background:#eaf7ff;border-left:4px solid #00a6d6;padding:14px 16px;border-radius:8px}
+a{color:#006494;text-decoration:none} a:hover{text-decoration:underline}
+footer{text-align:center;color:#667085;padding:20px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>Hỗ trợ VKS TOTP</h1>
+<p>Trung tâm hỗ trợ sử dụng ứng dụng tạo mã xác thực hai lớp VKS TOTP.</p>
+</header>
+<main>
+<section class="card">
+<h2>Giới thiệu</h2>
+<p>VKS TOTP là ứng dụng tạo mã xác thực dùng một lần theo thời gian, giúp tăng cường bảo mật khi đăng nhập vào các hệ thống có hỗ trợ xác thực hai lớp.</p>
+<p>Sau khi quét mã QR hoặc nhập khóa thiết lập, ứng dụng có thể tạo mã xác thực ngay trên thiết bị và không cần kết nối Internet.</p>
+</section>
+
+<section class="card">
+<h2>Hướng dẫn sử dụng</h2>
+<h3>1. Thêm tài khoản bằng mã QR</h3>
+<ol>
+<li>Mở ứng dụng VKS TOTP.</li>
+<li>Chọn <strong>Thêm tài khoản</strong>.</li>
+<li>Chọn <strong>Quét mã QR</strong>.</li>
+<li>Cho phép ứng dụng sử dụng camera.</li>
+<li>Đưa mã QR do hệ thống cung cấp vào giữa khung hình.</li>
+</ol>
+<h3>2. Sử dụng mã xác thực</h3>
+<ol>
+<li>Mở VKS TOTP.</li>
+<li>Chọn tài khoản cần đăng nhập.</li>
+<li>Nhập mã đang hiển thị vào hệ thống trước khi thời gian đếm ngược kết thúc.</li>
+</ol>
+</section>
+
+<section class="card">
+<h2>Xử lý sự cố</h2>
+<h3>Mã xác thực không đúng</h3>
+<ul>
+<li>Kiểm tra thiết bị đang bật ngày giờ tự động.</li>
+<li>Đợi mã mới xuất hiện rồi thử lại.</li>
+<li>Đảm bảo bạn đang chọn đúng tài khoản.</li>
+<li>Liên hệ quản trị hệ thống nếu mã vẫn không được chấp nhận.</li>
+</ul>
+<h3>Mất điện thoại hoặc đổi điện thoại</h3>
+<p class="notice">Hãy liên hệ quản trị hệ thống để thu hồi cấu hình cũ và cấp lại mã QR mới.</p>
+</section>
+
+<section class="card">
+<h2>Quyền riêng tư và bảo mật</h2>
+<p>VKS TOTP lưu thông tin tài khoản xác thực trên thiết bị của người dùng. Ứng dụng không gửi khóa xác thực lên máy chủ của nhà phát triển.</p>
+<p>Quyền camera chỉ được sử dụng khi người dùng chủ động quét mã QR. Dữ liệu hình ảnh từ camera không được lưu trữ hoặc gửi đi.</p>
+<p>Xem đầy đủ tại <a href="#chinh-sach-quyen-rieng-tu">Chính sách quyền riêng tư</a>.</p>
+</section>
+
+<section class="card" id="chinh-sach-quyen-rieng-tu">
+<h2>Chính sách quyền riêng tư của VKS TOTP</h2>
+<p><strong>Ngày cập nhật:</strong> 19/06/2026</p>
+
+<h3>1. Phạm vi áp dụng</h3>
+<p>Chính sách này mô tả cách ứng dụng VKS TOTP xử lý thông tin trong quá trình người dùng sử dụng ứng dụng để tạo mã xác thực dùng một lần theo thời gian.</p>
+
+<h3>2. Dữ liệu được xử lý</h3>
+<p>Ứng dụng xử lý thông tin cấu hình TOTP gồm tên đơn vị, tên tài khoản, khóa xác thực và các tham số kỹ thuật cần thiết để tạo mã OTP. Các thông tin này được lưu cục bộ trên thiết bị.</p>
+
+<h3>3. Dữ liệu không được thu thập</h3>
+<p>VKS TOTP không tạo hồ sơ người dùng, không thu thập dữ liệu quảng cáo, không theo dõi người dùng giữa các ứng dụng và không bán dữ liệu cá nhân.</p>
+
+<h3>4. Quyền camera</h3>
+<p>Quyền camera chỉ được sử dụng để quét mã QR khi người dùng chủ động chọn chức năng quét. Ứng dụng không lưu trữ hình ảnh camera và không tải hình ảnh lên máy chủ.</p>
+
+<h3>5. Lưu trữ và bảo vệ dữ liệu</h3>
+<p>Dữ liệu xác thực được lưu trên thiết bị bằng cơ chế lưu trữ bảo mật do hệ điều hành cung cấp.</p>
+
+<h3>6. Chia sẻ dữ liệu</h3>
+<p>Ứng dụng không chia sẻ khóa xác thực hoặc mã OTP với bên thứ ba.</p>
+
+<h3>7. Xóa dữ liệu</h3>
+<p>Người dùng có thể xóa từng tài khoản xác thực trong ứng dụng hoặc gỡ cài đặt ứng dụng để xóa dữ liệu được lưu trên thiết bị.</p>
+
+<h3>8. Liên hệ</h3>
+<p>Đơn vị phát hành: [TRUNG TÂM CÔNG NGHỆ VÀ DỮ LIỆU SỐ - CỤC THỐNG KÊ TỘI PHẠM VÀ CHUYỂN ĐỔI SỐ]<br>
+Email hỗ trợ: <a href="mailto:[ĐIỀN EMAIL HỖ TRỢ]">[hienpt_c2@vks.gov.vn]</a></p>
+</section>
+
+<section class="card">
+<h2>Liên hệ hỗ trợ</h2>
+<p><strong>Ứng dụng:</strong> VKS TOTP</p>
+<p><strong>Đơn vị phát hành:</strong> [TRUNG TÂM CÔNG NGHỆ VÀ DỮ LIỆU SỐ - CỤC THỐNG KÊ TỘI PHẠM VÀ CHUYỂN ĐỔI SỐ]</p>
+<p><strong>Email hỗ trợ:</strong> <a href="mailto:[ĐIỀN EMAIL HỖ TRỢ]">[hienpt_c2@vks.gov.vn]</a></p>
+<p><strong>Thời gian hỗ trợ:</strong> Giờ hành chính, từ thứ Hai đến thứ Sáu</p>
+</section>
+</main>
+<footer>© 2026 VKS TOTP. All rights reserved.</footer>
+</body>
+</html>
